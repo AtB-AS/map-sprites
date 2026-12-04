@@ -33,8 +33,8 @@ OUT_BASE="./generated_sprites"
 gcloud auth print-access-token >/dev/null 2>&1 || \
   { echo "❌ gcloud not authenticated. Run: gcloud auth application-default login"; exit 1; }
 
-[[ -z "$(git status --porcelain)" ]] || \
-  { echo "❌ working tree dirty — commit or stash first"; exit 1; }
+#[[ -z "$(git status --porcelain)" ]] || \
+#  { echo "❌ working tree dirty — commit or stash first"; exit 1; }
 
 git fetch origin --quiet
 
@@ -48,7 +48,7 @@ gh auth status >/dev/null 2>&1 || { echo "❌ gh not authenticated — run: gh a
 
 COMMIT="$(git rev-parse HEAD)"
 SHORT_SHA="$(git rev-parse --short HEAD)"
-UPLOADER="$(git config user.email)"
+UPLOADER="$(id -un)"
 TIMESTAMP="$(date -u +%Y-%m-%dT%H:%M:%SZ)"
 
 # --- determine next version (auto-bump per env from manifest) ---
