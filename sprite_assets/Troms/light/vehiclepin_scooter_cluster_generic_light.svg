@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="76" height="48" viewBox="0 0 76 48" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="69" height="48" viewBox="0 0 69 48" fill="none">
 <g id="sprite_assets/Troms/light/vehiclepin_scooter_cluster_generic_light" filter="url(#filter0_d_12129_16925)">
-<path d="M8 24C8 15.16 15.16 8 24 8H52C60.84 8 68 15.16 68 24C68 32.84 60.84 40 52 40H24C15.16 40 8 32.84 8 24Z" fill="white" />
-<path d="M24 9H52C60.28 9 67 15.72 67 24C67 32.28 60.28 39 52 39H24C15.72 39 9 32.28 9 24C9 15.72 15.72 9 24 9Z" stroke="white" stroke-width="2" />
+<g clip-path="url(#clip0_12129_16925)">
+<path d="M8 24C8 15.16 15.16 8 24 8H45C53.84 8 61 15.16 61 24V24C61 32.84 53.84 40 45 40H24C15.16 40 8 32.84 8 24V24Z" fill="white" />
 <g id=".BaseTransportElement">
 <path d="M10 24C10 16.27 16.27 10 24 10C31.73 10 38 16.27 38 24C38 31.73 31.73 38 24 38C16.27 38 10 31.73 10 24Z" fill="#6B9956" />
 <g id="Icon template">
@@ -14,13 +14,14 @@
 </g>
 </g>
 </g>
-<rect id="mapbox-content" opacity="0.67" x="42" y="12" width="16" height="24" fill="#EDEDED" fill-opacity="0.01" />
-<rect id="mapbox-stretch-x-1" x="42" y="32" width="1" height="8" fill="#E1B4B3" fill-opacity="0.01" />
+<rect id="mapbox-content" opacity="0.67" x="39" y="12" width="16" height="24" fill="#EDEDED" fill-opacity="0.01" />
 <rect id="mapbox-stretch-x-2" x="51" y="32" width="1" height="8" fill="#E1B4B3" fill-opacity="0.01" />
-<rect id="mapbox-stretch-y" opacity="0.43" x="38" y="23" width="30" height="2" fill="#DEB673" fill-opacity="0.01" />
+<rect id="mapbox-stretch-y" opacity="0.43" x="34.5" y="23" width="26.5" height="2" fill="#DEB673" fill-opacity="0.01" />
+</g>
+<path d="M24 9H45C53.28 9 60 15.72 60 24C60 32.28 53.28 39 45 39H24C15.72 39 9 32.28 9 24C9 15.72 15.72 9 24 9Z" stroke="white" stroke-width="2" />
 </g>
 <defs>
-<filter id="filter0_d_12129_16925" x="0" y="0" width="76" height="48" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<filter id="filter0_d_12129_16925" x="0" y="0" width="69" height="48" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
 <feFlood flood-opacity="0" result="BackgroundImageFix" />
 <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha" />
 <feOffset />
@@ -29,5 +30,8 @@
 <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_12129_16925" />
 <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_12129_16925" result="shape" />
 </filter>
+<clipPath id="clip0_12129_16925">
+<path d="M8 24C8 15.16 15.16 8 24 8H45C53.84 8 61 15.16 61 24V24C61 32.84 53.84 40 45 40H24C15.16 40 8 32.84 8 24V24Z" fill="white" />
+</clipPath>
 </defs>
 </svg>
