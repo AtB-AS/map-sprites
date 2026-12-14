@@ -22,8 +22,8 @@
 </g>
 </g>
 <rect id="mapbox-content" opacity="0.67" x="62" y="18" width="16" height="24" fill="#EDEDED" fill-opacity="0.01" />
-<rect id="mapbox-stretch-x-2" x="77" y="44" width="1" height="8" fill="#E1B4B3" fill-opacity="0.01" />
-<rect id="mapbox-stretch-y" opacity="0.43" x="50" y="29" width="44" height="2" fill="#DEB673" fill-opacity="0.01" />
+<rect id="mapbox-stretch-x" x="77" y="44" width="1" height="8" fill="#E1B4B3" fill-opacity="0.01" />
+<rect id="mapbox-stretch-y" opacity="0.43" x="50" y="29" width="23" height="2" fill="#DEB673" fill-opacity="0.01" />
 </g>
 <defs>
 <filter id="filter0_d_12129_23191" x="0" y="0" width="102" height="65" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">

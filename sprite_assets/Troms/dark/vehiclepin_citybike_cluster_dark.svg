@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="69" height="48" viewBox="0 0 69 48" fill="none">
 <g id="sprite_assets/Troms/dark/vehiclepin_citybike_cluster_dark" filter="url(#filter0_d_12129_20563)">
-<g clip-path="url(#clip0_12129_20563)">
 <path d="M8 24C8 15.16 15.16 8 24 8H45C53.84 8 61 15.16 61 24V24C61 32.84 53.84 40 45 40H24C15.16 40 8 32.84 8 24V24Z" fill="black" />
+<path d="M24 9H45C53.28 9 60 15.72 60 24C60 32.28 53.28 39 45 39H24C15.72 39 9 32.28 9 24C9 15.72 15.72 9 24 9Z" stroke="black" stroke-width="2" />
 <g id=".BaseTransportElement">
 <path d="M10 24C10 16.27 16.27 10 24 10C31.73 10 38 16.27 38 24C38 31.73 31.73 38 24 38C16.27 38 10 31.73 10 24Z" fill="#8F1011" />
 <g id="Icon template">
@@ -17,10 +17,8 @@
 </g>
 </g>
 <rect id="mapbox-content" opacity="0.67" x="39" y="12" width="16" height="24" fill="#EDEDED" fill-opacity="0.01" />
-<rect id="mapbox-stretch-x-2" x="51" y="32" width="1" height="8" fill="#E1B4B3" fill-opacity="0.01" />
-<rect id="mapbox-stretch-y" opacity="0.43" x="34.5" y="23" width="26.5" height="2" fill="#DEB673" fill-opacity="0.01" />
-</g>
-<path d="M24 9H45C53.28 9 60 15.72 60 24C60 32.28 53.28 39 45 39H24C15.72 39 9 32.28 9 24C9 15.72 15.72 9 24 9Z" stroke="black" stroke-width="2" />
+<rect id="mapbox-stretch-x" x="41" y="32" width="1" height="8" fill="#E1B4B3" fill-opacity="0.01" />
+<rect id="mapbox-stretch-y" opacity="0.43" x="38" y="23" width="23" height="2" fill="#DEB673" fill-opacity="0.01" />
 </g>
 <defs>
 <filter id="filter0_d_12129_20563" x="0" y="0" width="69" height="48" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
@@ -32,8 +30,5 @@
 <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_12129_20563" />
 <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_12129_20563" result="shape" />
 </filter>
-<clipPath id="clip0_12129_20563">
-<path d="M8 24C8 15.16 15.16 8 24 8H45C53.84 8 61 15.16 61 24V24C61 32.84 53.84 40 45 40H24C15.16 40 8 32.84 8 24V24Z" fill="white" />
-</clipPath>
 </defs>
 </svg>
