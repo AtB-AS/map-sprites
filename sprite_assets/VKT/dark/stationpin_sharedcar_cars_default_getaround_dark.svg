@@ -16,8 +16,8 @@
 </g>
 </g>
 </g>
-<rect id="mapbox-content" opacity="0.67" x="39" y="16.5" width="7" height="15" fill="#EDEDED" fill-opacity="0.01" />
-<rect id="mapbox-stretch-x" x="39" y="32" width="1" height="8" fill="#E1B4B3" fill-opacity="0.01" />
+<rect id="mapbox-content" opacity="0.67" x="44" y="16.5" width="7" height="15" fill="#EDEDED" fill-opacity="0.01" />
+<rect id="mapbox-stretch-x" x="44" y="32" width="1" height="8" fill="#E1B4B3" fill-opacity="0.01" />
 <rect id="mapbox-stretch-y" opacity="0.43" x="38" y="23" width="19.5" height="2" fill="#DEB673" fill-opacity="0.01" />
 </g>
 <path d="M12 9H53.5C55.16 9 56.5 10.34 56.5 12V36C56.5 37.66 55.16 39 53.5 39H12C10.34 39 9 37.66 9 36V12C9 10.39 10.26 9.08 11.85 9L12 9Z" stroke="black" stroke-width="2" />
