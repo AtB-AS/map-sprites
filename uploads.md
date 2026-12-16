@@ -16,3 +16,4 @@ Append-only log. Each row = one upload run (all four tenants uploaded to the sam
 | 2026-08-31T09:28:20Z | prod | v8 | 3847d4e | adrianwisthakvag@gmail.com |
 | 2026-12-04T12:31:33Z | staging | v9 | 5bb1cdb | martin |
 | 2026-12-04T12:34:28Z | prod | v9 | 7ca9b44 | martin |
+| 2026-12-16T14:07:44Z | staging | v10 | 825059c | cbrevik |
