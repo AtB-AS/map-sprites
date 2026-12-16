@@ -3,6 +3,9 @@
 <rect x="10" y="10" width="24" height="12" rx="6" fill="white"/>
 <rect x="9" y="9" width="26" height="14" rx="7" stroke="white" stroke-width="2"/>
 <rect id="Rectangle 715" x="10" y="10" width="12" height="12" rx="6" fill="#54A37C"/>
+<rect id="mapbox-content" opacity="0.67" x="25" y="13" width="4" height="6" fill="#EDEDED" fill-opacity="0.01"/>
+<rect id="mapbox-stretch-x" x="27" y="19" width="1" height="3" fill="#E1B4B3" fill-opacity="0.01"/>
+<rect id="mapbox-stretch-y" opacity="0.43" x="22" y="15" width="12" height="2" fill="#DEB673" fill-opacity="0.01"/>
 </g>
 <defs>
 <filter id="filter0_d_12129_17146" x="0" y="0" width="44" height="32" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
