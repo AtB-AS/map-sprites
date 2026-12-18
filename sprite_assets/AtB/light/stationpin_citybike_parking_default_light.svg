@@ -1,31 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="66" height="48" viewBox="0 0 66 48" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="40" height="30" viewBox="0 0 40 30" fill="none">
 <g id="sprite_assets/AtB/light/stationpin_citybike_parking_default_light" filter="url(#filter0_d_8318_6959)">
-<g clip-path="url(#clip0_8318_6959)">
-<path d="M8 12C8 9.79 9.79 8 12 8H53.5C55.71 8 57.5 9.79 57.5 12V36C57.5 38.21 55.71 40 53.5 40H12C9.79 40 8 38.21 8 36V12Z" fill="white" />
+<path d="M5.76 8.64C5.76 7.05 7.05 5.76 8.64 5.76H30.88C32.47 5.76 33.76 7.05 33.76 8.64V20.88C33.76 22.47 32.47 23.76 30.88 23.76H8.64C7.05 23.76 5.76 22.47 5.76 20.88V8.64Z" fill="white" />
+<path d="M8.64 6.48H30.88C32.07 6.48 33.04 7.45 33.04 8.64V20.88C33.04 22.07 32.07 23.04 30.88 23.04H8.64C7.45 23.04 6.48 22.07 6.48 20.88V8.64C6.48 7.45 7.45 6.48 8.64 6.48Z" stroke="white" stroke-width="1.44" />
 <g id="Zone icon">
-<path d="M10 14C10 11.79 11.79 10 14 10H34C36.21 10 38 11.79 38 14V34C38 36.21 36.21 38 34 38H14C11.79 38 10 36.21 10 34V14Z" fill="#0959AA" />
+<path d="M7.2 9.76C7.2 8.66 8.1 7.76 9.2 7.76H19.2C20.3 7.76 21.2 8.66 21.2 9.76V19.76C21.2 20.86 20.3 21.76 19.2 21.76H9.2C8.1 21.76 7.2 20.86 7.2 19.76V9.76Z" fill="#0959AA" />
 <g id="parking-area-square">
-<path id="Vector" d="M20.71 31.42C20.22 31.42 19.13 31.19 19.13 30.7V18.29C19.13 17.81 19.52 17.42 20 17.42H24.66C27.08 17.42 29.04 19.38 29.04 21.79C29.04 24.21 27.08 26.2 24.66 26.2H22.22V30.7C22.22 31.19 21.19 31.42 20.71 31.42ZM22.22 23.2H23.72C25.17 23.2 26.22 23.15 26.22 21.7C26.22 20.31 25.17 20.2 23.72 20.2H22.22V23.2Z" fill="white" />
+<path id="Vector" d="M12.55 18.47C12.31 18.47 11.76 18.35 11.76 18.11V11.91C11.76 11.66 11.96 11.47 12.2 11.47H14.53C15.74 11.47 16.72 12.45 16.72 13.66C16.72 14.86 15.74 15.86 14.53 15.86H13.31V18.11C13.31 18.35 12.79 18.47 12.55 18.47ZM13.31 14.36H14.06C14.78 14.36 15.31 14.34 15.31 13.61C15.31 12.91 14.78 12.86 14.06 12.86H13.31V14.36Z" fill="white" />
 </g>
 </g>
-<rect id="mapbox-content" opacity="0.67" x="44" y="16.5" width="7" height="15" fill="#EDEDED" fill-opacity="0.01" />
-<rect id="mapbox-stretch-x" x="44" y="32" width="1" height="8" fill="#E1B4B3" fill-opacity="0.01" />
-<rect id="mapbox-stretch-y" opacity="0.43" x="38" y="23" width="19.5" height="2" fill="#DEB673" fill-opacity="0.01" />
-</g>
-<path d="M12 9H53.5C55.16 9 56.5 10.34 56.5 12V36C56.5 37.66 55.16 39 53.5 39H12C10.34 39 9 37.66 9 36V12C9 10.39 10.26 9.08 11.85 9L12 9Z" stroke="white" stroke-width="2" />
+<rect id="mapbox-content" opacity="0.67" x="24.76" y="9.76" width="5.04" height="10.8" fill="#EDEDED" fill-opacity="0.01" />
+<rect id="mapbox-stretch-x" x="23.76" y="14.76" width="0.72" height="5.76" fill="#E1B4B3" fill-opacity="0.01" />
+<rect id="mapbox-stretch-y" opacity="0.43" x="21.2" y="13.76" width="10" height="2" fill="#DEB673" fill-opacity="0.01" />
 </g>
 <defs>
-<filter id="filter0_d_8318_6959" x="0" y="0" width="65.5" height="48" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<filter id="filter0_d_8318_6959" x="0" y="0" width="39.52" height="29.52" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
 <feFlood flood-opacity="0" result="BackgroundImageFix" />
 <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha" />
 <feOffset />
-<feGaussianBlur stdDeviation="4" />
+<feGaussianBlur stdDeviation="2.88" />
 <feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.23 0" />
 <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_8318_6959" />
 <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_8318_6959" result="shape" />
 </filter>
-<clipPath id="clip0_8318_6959">
-<path d="M8 12C8 9.79 9.79 8 12 8H53.5C55.71 8 57.5 9.79 57.5 12V36C57.5 38.21 55.71 40 53.5 40H12C9.79 40 8 38.21 8 36V12Z" fill="white" />
-</clipPath>
 </defs>
 </svg>
