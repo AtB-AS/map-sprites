@@ -1,39 +1,42 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="66" height="48" viewBox="0 0 66 48" fill="none">
-<g id="sprite_assets/Troms/dark/stationpin_citybike_bikes_default_dark" filter="url(#filter0_d_12129_23377)">
-<g clip-path="url(#clip0_12129_23377)">
-<path d="M8 12C8 9.79 9.79 8 12 8H53.5C55.71 8 57.5 9.79 57.5 12V36C57.5 38.21 55.71 40 53.5 40H12C9.79 40 8 38.21 8 36V12Z" fill="black" />
+<svg xmlns="http://www.w3.org/2000/svg" width="44" height="33" viewBox="0 0 44 33" fill="none">
+<g id="sprite_assets/Troms/dark/stationpin_citybike_bikes_default_dark" filter="url(#filter0_d_12394_6652)">
+<g clip-path="url(#clip0_12394_6652)">
+<path d="M6.4 9.6C6.4 7.83 7.83 6.4 9.6 6.4H34.31C36.08 6.4 37.51 7.83 37.51 9.6V23.2C37.51 24.97 36.08 26.4 34.31 26.4H9.6C7.83 26.4 6.4 24.97 6.4 23.2V9.6Z" fill="black" />
 <g id=".BaseTransportElement">
-<rect x="10" y="10" width="28" height="28" rx="2" fill="#8F1011" />
+<rect x="8" y="8.62" width="15.56" height="15.56" rx="1.11" fill="#8F1011" />
 <g id="Icon template">
-<g id="Icon">
+<g id="Icon" clip-path="url(#clip1_12394_6652)">
 <g id="Vector">
-<path d="M18.79 24.83C17.41 24.83 16.29 25.95 16.29 27.33C16.29 28.71 17.41 29.83 18.79 29.83C20.17 29.83 21.29 28.71 21.29 27.33C21.29 25.95 20.17 24.83 18.79 24.83ZM14.62 27.33C14.62 25.03 16.49 23.17 18.79 23.17C21.09 23.17 22.96 25.03 22.96 27.33C22.96 29.63 21.09 31.5 18.79 31.5C16.49 31.5 14.62 29.63 14.62 27.33Z" fill-rule="evenodd" clip-rule="evenodd" fill="white" />
-<path d="M29.21 24.83C27.83 24.83 26.71 25.95 26.71 27.33C26.71 28.71 27.83 29.83 29.21 29.83C30.59 29.83 31.71 28.71 31.71 27.33C31.71 25.95 30.59 24.83 29.21 24.83ZM25.04 27.33C25.04 25.03 26.91 23.17 29.21 23.17C31.51 23.17 33.38 25.03 33.38 27.33C33.38 29.63 31.51 31.5 29.21 31.5C26.91 31.5 25.04 29.63 25.04 27.33Z" fill-rule="evenodd" clip-rule="evenodd" fill="white" />
-<path d="M27.56 19.96C27.95 20.21 28.08 20.72 27.83 21.11L23.66 27.78C23.51 28.02 23.25 28.17 22.96 28.17H18.79C18.33 28.17 17.96 27.79 17.96 27.33C17.96 26.87 18.33 26.5 18.79 26.5H22.5L26.41 20.23C26.66 19.84 27.17 19.72 27.56 19.96Z" fill-rule="evenodd" clip-rule="evenodd" fill="white" />
-<path d="M17.12 19.83C17.12 19.37 17.5 19 17.96 19H22.12C22.59 19 22.96 19.37 22.96 19.83C22.96 20.29 22.59 20.67 22.12 20.67H21.42L24.85 24.71C25.14 25.06 25.1 25.58 24.75 25.88C24.4 26.18 23.87 26.14 23.57 25.78L19.23 20.66H17.96C17.5 20.66 17.12 20.29 17.12 19.83V19.83Z" fill-rule="evenodd" clip-rule="evenodd" fill="white" />
-<path d="M27.42 18.22C27.79 18.24 28.14 18.28 28.48 18.37C29.09 18.53 29.47 18.81 29.65 19.41C29.77 19.85 30.24 20.11 30.68 19.98C31.13 19.86 31.38 19.39 31.25 18.95C30.87 17.62 29.89 17.02 28.91 16.76C28.19 16.56 27.37 16.54 26.75 16.52C26.6 16.52 26.47 16.51 26.35 16.5C25.75 16.47 25.34 17.05 25.5 17.58L28.41 27.57C28.54 28.01 29 28.26 29.44 28.13C29.88 28 30.13 27.54 30 27.1L27.42 18.21V18.22Z" fill-rule="evenodd" clip-rule="evenodd" fill="white" />
+<path d="M12.88 16.86C12.12 16.86 11.5 17.48 11.5 18.25C11.5 19.02 12.12 19.64 12.88 19.64C13.65 19.64 14.27 19.02 14.27 18.25C14.27 17.48 13.65 16.86 12.88 16.86ZM10.57 18.25C10.57 16.97 11.61 15.94 12.88 15.94C14.16 15.94 15.2 16.97 15.2 18.25C15.2 19.53 14.16 20.57 12.88 20.57C11.61 20.57 10.57 19.53 10.57 18.25Z" fill-rule="evenodd" clip-rule="evenodd" fill="white" />
+<path d="M18.67 16.86C17.9 16.86 17.28 17.48 17.28 18.25C17.28 19.02 17.9 19.64 18.67 19.64C19.44 19.64 20.06 19.02 20.06 18.25C20.06 17.48 19.44 16.86 18.67 16.86ZM16.36 18.25C16.36 16.97 17.39 15.94 18.67 15.94C19.95 15.94 20.99 16.97 20.99 18.25C20.99 19.53 19.95 20.57 18.67 20.57C17.39 20.57 16.36 19.53 16.36 18.25Z" fill-rule="evenodd" clip-rule="evenodd" fill="white" />
+<path d="M17.76 14.16C17.98 14.29 18.04 14.58 17.91 14.8L15.59 18.5C15.51 18.63 15.36 18.72 15.2 18.72H12.88C12.63 18.72 12.42 18.51 12.42 18.25C12.42 18 12.63 17.79 12.88 17.79H14.94L17.12 14.3C17.26 14.09 17.54 14.02 17.76 14.16Z" fill-rule="evenodd" clip-rule="evenodd" fill="white" />
+<path d="M11.96 14.09C11.96 13.83 12.16 13.62 12.42 13.62H14.74C14.99 13.62 15.2 13.83 15.2 14.09C15.2 14.34 14.99 14.55 14.74 14.55H14.35L16.25 16.79C16.41 16.99 16.39 17.28 16.19 17.45C16 17.61 15.71 17.59 15.54 17.39L13.13 14.55H12.42C12.16 14.55 11.96 14.34 11.96 14.08V14.09Z" fill-rule="evenodd" clip-rule="evenodd" fill="white" />
+<path d="M17.68 13.19C17.88 13.2 18.08 13.22 18.27 13.27C18.61 13.36 18.82 13.52 18.92 13.85C18.99 14.1 19.25 14.24 19.49 14.17C19.74 14.1 19.88 13.84 19.81 13.6C19.6 12.86 19.05 12.52 18.51 12.38C18.11 12.27 17.65 12.25 17.31 12.24C17.23 12.24 17.15 12.24 17.08 12.23C16.75 12.22 16.52 12.54 16.61 12.83L18.23 18.38C18.3 18.63 18.56 18.77 18.8 18.7C19.05 18.62 19.19 18.37 19.11 18.12L17.68 13.19V13.19Z" fill-rule="evenodd" clip-rule="evenodd" fill="white" />
 </g>
 </g>
 </g>
 </g>
-<rect id="mapbox-content" opacity="0.67" x="44" y="16.5" width="7" height="15" fill="#EDEDED" fill-opacity="0.01" />
-<rect id="mapbox-stretch-x" x="44" y="32" width="1" height="8" fill="#E1B4B3" fill-opacity="0.01" />
-<rect id="mapbox-stretch-y" opacity="0.43" x="38" y="23" width="19.5" height="2" fill="#DEB673" fill-opacity="0.01" />
+<rect id="mapbox-content" opacity="0.67" x="27.73" y="10.4" width="5.6" height="12" fill="#EDEDED" fill-opacity="0.01" />
+<rect id="mapbox-stretch-x" x="30.31" y="18.8" width="0.45" height="3.6" fill="#E1B4B3" fill-opacity="0.01" />
+<rect id="mapbox-stretch-y" opacity="0.43" x="23.55" y="15.78" width="13.96" height="1.25" fill="#DEB673" fill-opacity="0.01" />
 </g>
-<path d="M12 9H53.5C55.16 9 56.5 10.34 56.5 12V36C56.5 37.66 55.16 39 53.5 39H12C10.34 39 9 37.66 9 36V12C9 10.39 10.26 9.08 11.85 9L12 9Z" stroke="black" stroke-width="2" />
+<path d="M9.6 7.2H34.31C35.64 7.2 36.71 8.27 36.71 9.6V23.2C36.71 24.53 35.64 25.6 34.31 25.6H9.6C8.28 25.6 7.2 24.53 7.2 23.2V9.6C7.2 8.27 8.28 7.2 9.6 7.2Z" stroke="black" stroke-width="1.6" />
 </g>
 <defs>
-<filter id="filter0_d_12129_23377" x="0" y="0" width="65.5" height="48" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<filter id="filter0_d_12394_6652" x="0" y="0" width="43.91" height="32.8" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
 <feFlood flood-opacity="0" result="BackgroundImageFix" />
 <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha" />
 <feOffset />
-<feGaussianBlur stdDeviation="4" />
+<feGaussianBlur stdDeviation="3.2" />
 <feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.23 0" />
-<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_12129_23377" />
-<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_12129_23377" result="shape" />
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_12394_6652" />
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_12394_6652" result="shape" />
 </filter>
-<clipPath id="clip0_12129_23377">
-<path d="M8 12C8 9.79 9.79 8 12 8H53.5C55.71 8 57.5 9.79 57.5 12V36C57.5 38.21 55.71 40 53.5 40H12C9.79 40 8 38.21 8 36V12Z" fill="white" />
+<clipPath id="clip0_12394_6652">
+<path d="M6.4 9.6C6.4 7.83 7.83 6.4 9.6 6.4H34.31C36.08 6.4 37.51 7.83 37.51 9.6V23.2C37.51 24.97 36.08 26.4 34.31 26.4H9.6C7.83 26.4 6.4 24.97 6.4 23.2V9.6Z" fill="white" />
+</clipPath>
+<clipPath id="clip1_12394_6652">
+<rect width="11.11" height="11.11" fill="white" transform="translate(10.22 10.84)" />
 </clipPath>
 </defs>
 </svg>
