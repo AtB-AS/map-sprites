@@ -1,21 +1,21 @@
 <svg width="44" height="32" viewBox="0 0 44 32" fill="none" xmlns="http://www.w3.org/2000/svg">
-<g id="sprite_assets/AtB/light/vehiclepin_sharedcar_cluster_minimized_generic_light" filter="url(#filter0_d_8318_6823)">
+<g id="sprite_assets/AtB/light/vehiclepin_sharedcar_cluster_minimized_generic_light" filter="url(#filter0_d_12358_6116)">
 <rect x="10" y="10" width="24" height="12" rx="6" fill="white"/>
 <rect x="9" y="9" width="26" height="14" rx="7" stroke="white" stroke-width="2"/>
 <rect id="Rectangle 715" x="10" y="10" width="12" height="12" rx="6" fill="#4C1A4C"/>
-<rect id="mapbox-content" opacity="0.67" x="23.5" y="8.5" width="7" height="15" fill="#EDEDED" fill-opacity="0.01"/>
-<rect id="mapbox-stretch-x" x="27" y="19" width="1" height="3" fill="#E1B4B3" fill-opacity="0.01"/>
+<rect id="mapbox-content" opacity="0.67" x="26" y="11" width="5.04" height="10.8" fill="#EDEDED" fill-opacity="0.01"/>
+<rect id="mapbox-stretch-x" x="28" y="18" width="1" height="3" fill="#E1B4B3" fill-opacity="0.01"/>
 <rect id="mapbox-stretch-y" opacity="0.43" x="22" y="15" width="12" height="2" fill="#DEB673" fill-opacity="0.01"/>
 </g>
 <defs>
-<filter id="filter0_d_8318_6823" x="0" y="0" width="44" height="32" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<filter id="filter0_d_12358_6116" x="0" y="0" width="44" height="32" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
 <feFlood flood-opacity="0" result="BackgroundImageFix"/>
 <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
 <feOffset/>
 <feGaussianBlur stdDeviation="4"/>
 <feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.23 0"/>
-<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_8318_6823"/>
-<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_8318_6823" result="shape"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_12358_6116"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_12358_6116" result="shape"/>
 </filter>
 </defs>
 </svg>
